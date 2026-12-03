@@ -1,0 +1,6 @@
+node_modules
+chrome-profile
+specification.json
+__pycache__/
+*.pyc
+
