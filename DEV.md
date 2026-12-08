@@ -52,11 +52,6 @@ sudo systemctl enable --now polyapi
 ```sh
 sudo mkdir -p /var/cache/nginx/polytoria_api /var/cache/nginx/polytoria_cdn
 sudo chown -R www-data:www-data /var/cache/nginx
-
-sudo mkdir -p /var/www/polyapi-analytics
-sudo chown -R www-data:www-data /var/www/polyapi-analytics
-
-sudo htpasswd -c /etc/nginx/.polyapipasswd admin
 ```
 
 ### `/etc/nginx/sites-available/polytoria-proxy.conf`
